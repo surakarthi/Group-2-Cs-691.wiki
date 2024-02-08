@@ -22,4 +22,4 @@ Plant diseases cause a major production and economic losses in the agricultural 
 ### Presentations (Sprint Reviews)
 #### Sprint 0
 [Watch Deliverable 1 Presentation Video ](https://youtu.be/NDn-MFOQWOA)
-[click here to download mp4 file ](https://github.com/surakarthi/Group-2-Cs-691/blob/main/wikiimages/video1832836054.MP4)
+||[click here to download mp4 file ](https://github.com/surakarthi/Group-2-Cs-691/blob/main/wikiimages/video1832836054.MP4)
