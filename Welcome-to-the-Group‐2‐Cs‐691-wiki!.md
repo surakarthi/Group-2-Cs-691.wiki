@@ -16,8 +16,9 @@ Plant diseases cause a major production and economic losses in the agricultural 
 |  Keras                          | Open Cv                         | numpy                         |
 | <img src="https://github.com/surakarthi/Group-2-Cs-691/blob/main/wikiimages/python.png" width="200" height="200"> | <img src="https://github.com/surakarthi/Group-2-Cs-691/blob/main/wikiimages/tensor.png" width="200" height="200"> | <img src="https://github.com/surakarthi/Group-2-Cs-691/blob/main/wikiimages/colab.jpg" width="200" height="200"> |
 | Python                         | TensorFlow                          | Colab                         |
-| <img src="link_to_image_7" width="200" height="200"> | <img src="link_to_image_8" width="200" height="200"> | <img src="link_to_image_9" width="200" height="200"> |
-| Name 7 <email7@example.com>                          | Name 8 <email8@example.com>                          | Name 9 <email9@example.com> 
+| <img src="https://github.com/surakarthi/Group-2-Cs-691/blob/main/wikiimages/math.png" width="200" height="200"> | 
+Matplotlib
+                          
 
 ### Presentations (Sprint Reviews)
 #### Sprint 0
