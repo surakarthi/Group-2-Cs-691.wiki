@@ -14,8 +14,8 @@ Plant diseases cause a major production and economic losses in the agricultural 
 | <img src="https://github.com/surakarthi/Group-2-Cs-691/blob/main/wikiimages/keras.jpg" width="200" height="200"> | <img src="https://github.com/surakarthi/Group-2-Cs-691/blob/main/wikiimages/open%20cv.png" width="200" height="200"> | <img src="https://github.com/surakarthi/Group-2-Cs-691/blob/main/wikiimages/numpy.png" width="200" height="200"> |
 |------------------------------------------------------|------------------------------------------------------|------------------------------------------------------|
 |  Keras                          | Open Cv                         | numpy                         |
-| <img src="link_to_image_4" width="200" height="200"> | <img src="link_to_image_5" width="200" height="200"> | <img src="link_to_image_6" width="200" height="200"> |
-| Name 4 <email4@example.com>                          | Name 5 <email5@example.com>                          | Name 6 <email6@example.com>                          |
+| <img src="https://github.com/surakarthi/Group-2-Cs-691/blob/main/wikiimages/python.png" width="200" height="200"> | <img src="link_to_image_5" width="200" height="200"> | <img src="link_to_image_6" width="200" height="200"> |
+| Python                         | Name 5 <email5@example.com>                          | Name 6 <email6@example.com>                          |
 | <img src="link_to_image_7" width="200" height="200"> | <img src="link_to_image_8" width="200" height="200"> | <img src="link_to_image_9" width="200" height="200"> |
 | Name 7 <email7@example.com>                          | Name 8 <email8@example.com>                          | Name 9 <email9@example.com> 
 
