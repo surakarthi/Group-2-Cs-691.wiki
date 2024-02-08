@@ -6,3 +6,4 @@ Plant diseases cause a major production and economic losses in the agricultural 
 #### Team Members:![Karthik Sura](https://github.com/surakarthi/Group-2-Cs-691/blob/main/wikiimages/WhatsApp%20Image%202024-02-07%20at%209.30.57%20PM.jpeg) 
 Karthik Sura
 
+
