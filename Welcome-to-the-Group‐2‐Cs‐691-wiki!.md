@@ -10,3 +10,14 @@ Plant diseases cause a major production and economic losses in the agricultural 
 | Karthik Sura <ks58499n@pace.edu>                          | Katikam Priyanka <PK37193n@pace.edu>                          | Tejeshwar Reddy <td70911n@pace.edu>                          |
 | <img src="https://github.com/surakarthi/Group-2-Cs-691/blob/main/wikiimages/WhatsApp%20Image%202024-02-07%20at%2011.03.54%20PM.jpeg" width="200" height="200"> | <img src="https://github.com/surakarthi/Group-2-Cs-691/blob/main/wikiimages/IMG_5581.JPG" width="200" height="200"> | <img src="https://github.com/surakarthi/Group-2-Cs-691/blob/main/wikiimages/IMG-20221011-WA0110.jpg" width="200" height="200"> |
 | Shiva Sai <Se55512n@pace.edu>                          | Tulasi Sherla <tulasi.sherla13@gmail.com>                          | Neelima Marepalli <marepallineelu@gmail.com>                          |
+#### Languages and Tools
+| <img src="link_to_image_1" width="200" height="200"> | <img src="link_to_image_2" width="200" height="200"> | <img src="link_to_image_3" width="200" height="200"> |
+|------------------------------------------------------|------------------------------------------------------|------------------------------------------------------|
+| Name 1 <email1@example.com>                          | Name 2 <email2@example.com>                          | Name 3 <email3@example.com>                          |
+| <img src="link_to_image_4" width="200" height="200"> | <img src="link_to_image_5" width="200" height="200"> | <img src="link_to_image_6" width="200" height="200"> |
+| Name 4 <email4@example.com>                          | Name 5 <email5@example.com>                          | Name 6 <email6@example.com>                          |
+| <img src="link_to_image_7" width="200" height="200"> | <img src="link_to_image_8" width="200" height="200"> | <img src="link_to_image_9" width="200" height="200"> |
+| Name 7 <email7@example.com>                          | Name 8 <email8@example.com>                          | Name 9 <email9@example.com> 
+
+######Presentations (Sprint Reviews)
+####### Sprint 0[Watch Deliverable 1 Presentation Video ](https://youtu.be/NDn-MFOQWOA)
