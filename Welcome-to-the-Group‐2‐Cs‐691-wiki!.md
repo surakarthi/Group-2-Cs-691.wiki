@@ -1,4 +1,4 @@
-# ## ## ## # ``Welcome to the Group-2-Cs-691 wiki!
+# Plant Disease Detection using CNN
 ## Project Description:
 Convolutional neural network models were developed to perform plant disease detection and diagnosis using simple leaves images of healthy and diseased plants, through deep learning methodologies. Training of the models was performed with the use of an open database of 19,721 images, containing different plants in a set of 15 distinct classes of [plant, disease] combinations, including healthy plants. Several model architectures were trained, with the best performance reaching a 93.6% success rate in identifying the corresponding [plant, disease] combination (or healthy plant). The significantly high success rate makes the model a very useful advisory or early warning tool, and an approach that could be further expanded to support an integrated plant disease identification system to operate in real cultivation conditions.
 ### Scope of the project:-
