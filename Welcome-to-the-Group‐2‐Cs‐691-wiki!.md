@@ -4,6 +4,11 @@ Convolutional neural network models were developed to perform plant disease dete
 ### Scope of the project:-
 Plant diseases cause a major production and economic losses in the agricultural industry. The disease management is a challenging task. Usually the diseases or its symptoms such as coloured spots or streaks are seen on the leaves of a plant. In plants most of the leaf diseases are caused by fungi, bacteria, and viruses. The diseases caused due to these organisms are characterized by different visual symptoms that could be observed in the leaves or stem of a plant. Usually, these symptoms are detected manually. With the help of CNN, Automatic detection of various diseases can be detected with the help of CNN. CNN plays a crucial role in the detection of plant diseases since it provides best results and reduces the human efforts. The CNN could be used in the field of agriculture for several applications. It includes detection of diseased leaf, stem or fruit, to measure the affected area by disease, to determine the colour of the affected area. Tomato cultivation is one of the most remunerative farming enterprises in India. The naked eye observation by the experts is approach usually taken in identification and detection of plants. This approach is time consuming in huge farms or land areas. The use of CNN techniques in detection and identification of Different plant diseases in the earlier stages and thereby the quality of the product could be increased. These systems monitor the plant such as leaves and stem and any variation observed from its characteristic features, variation will be automatically identified and also will be informed to the user.
 #### Team Members:
-<img src="https://github.com/surakarthi/Group-2-Cs-691/blob/main/wikiimages/pri.jpeg" width="200" height="200">
 
-
+| ![Image 1](link_to_image_1) | ![Image 2](link_to_image_2) | ![Image 3](link_to_image_3) |
+|-----------------------------|-----------------------------|-----------------------------|
+| Name 1 <email1@example.com> | Name 2 <email2@example.com> | Name 3 <email3@example.com> |
+| ![Image 4](link_to_image_4) | ![Image 5](link_to_image_5) | ![Image 6](link_to_image_6) |
+| Name 4 <email4@example.com> | Name 5 <email5@example.com> | Name 6 <email6@example.com> |
+| ![Image 7](link_to_image_7) | ![Image 8](link_to_image_8) | ![Image 9](link_to_image_9) |
+| Name 7 <email7@example.com> | Name 8 <email8@example.com> | Name 9 <email9@example.com> |
