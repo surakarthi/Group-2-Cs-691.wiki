@@ -29,4 +29,5 @@ Matplotlib
 ##### Sprint 1
 [Watch Deliverable 1 Presentation Video](https://www.youtube.com/watch?v=DBCddAqZa5c)<br>
 [click here to download mp4 file](https://github.com/surakarthi/Group-2-Cs-691/blob/main/wikiimages/video1750698998%20(1)%20(1).mp4)<br>
-[Download Deliverable 1 Presentation Slides as PowerPoint](https://github.com/surakarthi/Group-2-Cs-691/blob/main/wikiimages/final%20sprint%201.pptx)
+[Download Deliverable 1 Presentation Slides as PowerPoint](https://github.com/surakarthi/Group-2-Cs-691/blob/main/wikiimages/final%20sprint%201.pptx)<br>
+[  Watch Deliverable 1 Demo Video](https://www.youtube.com/watch?v=GQAM_DuhYh8)
