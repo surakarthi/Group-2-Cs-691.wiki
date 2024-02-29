@@ -27,5 +27,5 @@ Matplotlib
         || [Download Deliverable 1 Presentation Slides as PowerPoint](https://github.com/surakarthi/Group-2-Cs-691/blob/main/wikiimages/sprint%200.pptx) ||
 
 ##### Sprint 1
-1)[Watch Deliverable 2 Presentation Video](https://www.youtube.com/watch?v=DBCddAqZa5c)\n
+1)[Watch Deliverable 2 Presentation Video](https://www.youtube.com/watch?v=DBCddAqZa5c)<br>
 2)
