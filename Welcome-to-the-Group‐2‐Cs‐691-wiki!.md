@@ -24,3 +24,4 @@ Matplotlib
 #### Sprint 0
 [Watch Deliverable 1 Presentation Video ](https://youtu.be/NDn-MFOQWOA)
 ||[click here to download mp4 file ](https://github.com/surakarthi/Group-2-Cs-691/blob/main/wikiimages/video1832836054.MP4)
+[Download Deliverable 1 Presentation Slides as PowerPoint](https://github.com/surakarthi/Group-2-Cs-691/blob/main/wikiimages/sprint%200.pptx) ||
