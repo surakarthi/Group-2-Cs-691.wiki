@@ -33,4 +33,5 @@ Matplotlib
 [  Watch Deliverable 1 Demo Video](https://www.youtube.com/watch?v=GQAM_DuhYh8)
 ### Sprint 3
 [Watch Deliverable 2 Presentation Video](https://www.youtube.com/watch?v=tMmno_209H0)<br>
-[Watch Deliverable 2 Demo Video](https://www.youtube.com/watch?v=2whw_JmZpu4)
+[Watch Deliverable 2 Demo Video](https://www.youtube.com/watch?v=2whw_JmZpu4)<br>
+[Download Deliverable  Presentation Slides as PDF](https://github.com/surakarthi/Group-2-Cs-691/blob/main/sprint%202.pdf)
