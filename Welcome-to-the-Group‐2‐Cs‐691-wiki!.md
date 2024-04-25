@@ -38,3 +38,4 @@ Matplotlib
 
 ### Sprint 3
 [Watch Deliverable 3 Presentation Video](https://www.youtube.com/watch?v=IUlOctvY2Vo)
+[Download Deliverable 3 Presentation Slides as PowerPoint](https://github.com/surakarthi/Group-2-Cs-691/blob/main/wikiimages/sprint%203%20(3).pptx)
